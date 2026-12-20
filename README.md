@@ -13,6 +13,9 @@ A Python script that pulls live Warframe Arcane market prices from the **Warfram
 
 - Python 3.8+
 - `requests`
+- `pandas`
+- `numpy`
+- `time`
 
 Install dependencies:
 
