@@ -19,7 +19,7 @@ A Python script that pulls live Warframe Arcane market prices from the **Warfram
 - `time`
 - `matplotlib.pyplot`
 
-## Example output
+## Example Output
 ![Example output of arcane pack ranking](assets/ranking-graph-example.png)
 
 Install dependencies:
