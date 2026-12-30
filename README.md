@@ -26,3 +26,9 @@ Install dependencies:
 
 ```bash
 pip install -r requirements.txt
+
+## Author
+
+Jonathan Nkana
+
+Bachelor of Science in Actuarial and Financial Mathematics - University of Pretoria
